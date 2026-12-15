@@ -305,6 +305,10 @@
                   <td><code>git tag &lt;tag_name&gt;</code></td>
                   <td>Create a new tag.</td>
                 </tr>
+                <tr>
+                  <td><code>gh pr create --repo &lt;your-username&gt;/&lt;your-repo-name&gt;--base main --head &lt;your_branch_name&gt;</code></td>
+                  <td>Create a pull request.</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -490,6 +494,18 @@ then use the remote name when pushing:
                 <td><code>/rewind</code></td>
                 <td>rewinds the current checkpoint - lets you pick and restore a previous checkpoint in the conversation with or without the code</td>
               </tr>
+              <tr>
+                <td><code>/resume</code></td>
+                <td>goes back to a previous checkpoint in the conversation</td>
+              </tr>
+              <tr>
+                <td><code>/remote-control</code></td>
+                <td>enables you to follow up on the conversation remotely, from your phone for example.</td>
+              </tr>
+              <tr>
+                <td><code>/load</code></td>
+                <td>loads a previously saved conversation from a file</td>
+              </tr>
             
               </tbody>
 
@@ -513,6 +529,10 @@ then use the remote name when pushing:
                 <tr>
                   <td><code>claude mcp add --scope user context7 -- npx -y @upstash/context7-mcp</code></td>
                   <td>installs the context7 MCP in the current context</td>
+                </tr>
+                <tr>
+                  <td><code>claude mcp add -s project playwright -- npx @playwright/mcp@latest</code></td>
+                  <td>installs the playwright MCP in the current context</td>
                 </tr>
                 <tr>
                   <td><code>/mcp</code></td>
@@ -594,7 +614,7 @@ then use the remote name when pushing:
               <li>run a command like <code>create a github issue that readme is missing</code></li>
     
             </ol>
-            <h2>Example for a workflow using atlassian and github mcps with the feature-dev plugin</h2>
+            <h2>Example of a workflow using atlassian and github mcps</h2>
 
             <ol>
               <li>create a feature task in Jira with a detailed description</li>
@@ -602,10 +622,34 @@ then use the remote name when pushing:
               <li>in the claude code cli session, ask  claude to move the Jira issue to done</li>
               <li>in the claude code cli session, ask  claude to merge the PR</code></li>
           </ol>
-            
+          <h2>Example of a request using feature_dev plugin</h2>
+          <code> /feature-dev:feature-dev implement jira issue XXX in a Next.js application in a directory called frontend, then raise a PR when done</code>
+          <h2>Good practices</h2>
+          <p>It's a good idea to keep an eye on the context by using <code> /context</code> If you notice that the context starting to get full , you should anticipate and compact to reset it.</p>
+          <ol>
+              <li>ask claude to update CLAUDE.md to the latest changes<code> Add concise details to the end of CLAUDE.md with an update of what has been implemented, and change anything that is no longer accurate.</code></li>
+              <li>reset the context completely with <code> /clear</code> or by compacting with <code></code></li>
+          </ol>
 
           </div><a class="top" href="#home">↑ Back to top</a>
         </div>
+      </details>
+    </section>
+
+    <section>
+      <details>
+        <summary>codex cli</summary>
+        <div class="content">
+          <div class="card">
+            <h2>Installation</h2>
+            <ul>
+              <li># https://developers.openai.com/codex/cli/</li>
+              <li># npm install -g @openai/codex</li>
+              
+            </ul>
+            <h2>Usage</h2>
+            <p>codex exec "please review the file planning/Plan.md and write your feedback to planning/REVIEW.md"</p>
+          </div>
       </details>
     </section>
 
