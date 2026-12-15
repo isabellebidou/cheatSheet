@@ -23,11 +23,11 @@
 
 <body>
   <header>
-    <nav class="nav"><a href="#git">Git</a><a href="#claude">Claude</a><a href="#n8n">n8n</a><a href="#ollama">Ollama</a><a href="#javascript">JavaScript</a><a
-        href="#typescript">TypeScript</a><a href="#css">CSS</a><a href="#react">React</a><a
-        href="#angular">Angular</a><a href="#node">Node.js</a><a href="#python">Python</a><a
-        href="#databases">Databases</a><a href="#security">Security</a><a href="#ai">Agentic AI</a><a
-        href="#interview">Interview</a><a class="homeLink" href="https://isabellebidou.com/">Home</a></nav>
+    <nav class="nav"><a href="#git">Git</a><a href="#claude">Claude</a><a href="#n8n">n8n</a><a
+        href="#ollama">Ollama</a><a href="#javascript">JavaScript</a><a href="#typescript">TypeScript</a><a
+        href="#css">CSS</a><a href="#react">React</a><a href="#angular">Angular</a><a href="#node">Node.js</a><a
+        href="#python">Python</a><a href="#databases">Databases</a><a href="#security">Security</a><a href="#ai">Agentic
+        AI</a><a href="#interview">Interview</a><a class="homeLink" href="https://isabellebidou.com/">Home</a></nav>
   </header>
   <main id="home">
     <h1>Tech Knowledge Base</h1>
@@ -306,7 +306,9 @@
                   <td>Create a new tag.</td>
                 </tr>
                 <tr>
-                  <td><code>gh pr create --repo &lt;your-username&gt;/&lt;your-repo-name&gt;--base main --head &lt;your_branch_name&gt;</code></td>
+                  <td>
+                    <code>gh pr create --repo &lt;your-username&gt;/&lt;your-repo-name&gt;--base main --head &lt;your_branch_name&gt;</code>
+                  </td>
                   <td>Create a pull request.</td>
                 </tr>
               </tbody>
@@ -416,13 +418,12 @@ then use the remote name when pushing:
 // 4. bug ? use your hosting platform dashboard
 // to roll back to the previous stable build artifact.
         </pre>
-
             </div>
 
 
 
             <p>Disclaimer: Use these commands at your own discretion and always check what a command will do before
-              running it. I’m not responsible for any loss or damage resulting from their use.</p>
+              running it. I am not responsible for any loss or damage resulting from their use.</p>
 
           </div>
 
@@ -431,91 +432,93 @@ then use the remote name when pushing:
         </div>
       </details>
     </section>
-<section class="topic" id="claude">
+    <section class="topic" id="claude">
       <details>
         <summary>Claude code Cli</summary>
         <div class="content">
           <div class="card">
             <h2>General Commands</h2>
             <table>
-               <thead>
-              <tr>
-                <th>Command</th>
-                <th>Purpose</th>
-              </tr>
+              <thead>
+                <tr>
+                  <th>Command</th>
+                  <th>Purpose</th>
+                </tr>
               </thead>
               <tbody>
-              <tr>
-                <td><code>claude</code></td>
-                <td>starts the claude code cli</td>
-              </tr>
-              <tr>
-                <td><code>claude  --resume</code></td>
-                <td>resume a previous session</td>
-              </tr>
-              <tr>
-                <td><code>claude  --dangerously-skip-permissions</code></td>
-                <td>skips permission checks (use with caution)</td>
-              </tr>
-              <tr>
-                <td><code>/help</code></td>
-                <td>shows available commands and options</td>
-              </tr>
-              <tr>
-                <td><code>/init</code></td>
-                <td>writes CLAUDE.md</td>
-              </tr>
-              <tr>
-                <td><code>/model</code></td>
-                <td>shows the model you are using</td> 
-              </tr>
-              <tr>
-                <td><code>/status</code></td>
-                <td>shows the current usage status</td>
-              </tr>
-              <tr>
-                <td><code>/context</code></td>
-                <td>shows the remaining context details</td>
-              </tr>
-              <tr>  
-                <td><code>/compact</code></td>
-                <td>reduces the context size</td>
-              </tr>
-              <tr>
-                <td><code>/clear</code></td>
-                <td>clears the current context</td>
-              </tr>
-              <tr>
-                <td><code>/stats</code></td>
-                <td>shows the current usage stats</td>
-              </tr>
+                <tr>
+                  <td><code>claude</code></td>
+                  <td>starts the claude code cli</td>
+                </tr>
+                <tr>
+                  <td><code>claude  --resume</code></td>
+                  <td>resume a previous session</td>
+                </tr>
+                <tr>
+                  <td><code>claude  --dangerously-skip-permissions</code></td>
+                  <td>skips permission checks (use with caution)</td>
+                </tr>
+                <tr>
+                  <td><code>/help</code></td>
+                  <td>shows available commands and options</td>
+                </tr>
+                <tr>
+                  <td><code>/init</code></td>
+                  <td>writes CLAUDE.md</td>
+                </tr>
+                <tr>
+                  <td><code>/model</code></td>
+                  <td>shows the model you are using</td>
+                </tr>
+                <tr>
+                  <td><code>/status</code></td>
+                  <td>shows the current usage status</td>
+                </tr>
+                <tr>
+                  <td><code>/context</code></td>
+                  <td>shows the remaining context details</td>
+                </tr>
+                <tr>
+                  <td><code>/compact</code></td>
+                  <td>reduces the context size</td>
+                </tr>
+                <tr>
+                  <td><code>/clear</code></td>
+                  <td>clears the current context</td>
+                </tr>
+                <tr>
+                  <td><code>/stats</code></td>
+                  <td>shows the current usage stats</td>
+                </tr>
 
-              <tr>
-                <td><code>/rewind</code></td>
-                <td>rewinds the current checkpoint - lets you pick and restore a previous checkpoint in the conversation with or without the code</td>
-              </tr>
-              <tr>
-                <td><code>/resume</code></td>
-                <td>goes back to a previous checkpoint in the conversation</td>
-              </tr>
-              <tr>
-                <td><code>/remote-control</code></td>
-                <td>enables you to follow up on the conversation remotely, from your phone for example.</td>
-              </tr>
-              <tr>
-                <td><code>/load</code></td>
-                <td>loads a previously saved conversation from a file</td>
-              </tr>
-            
+                <tr>
+                  <td><code>/rewind</code></td>
+                  <td>rewinds the current checkpoint - lets you pick and restore a previous checkpoint in the
+                    conversation with or without the code</td>
+                </tr>
+                <tr>
+                  <td><code>/resume</code></td>
+                  <td>goes back to a previous checkpoint in the conversation</td>
+                </tr>
+                <tr>
+                  <td><code>/remote-control</code></td>
+                  <td>enables you to follow up on the conversation remotely, from your phone for example.</td>
+                </tr>
+                <tr>
+                  <td><code>/load</code></td>
+                  <td>loads a previously saved conversation from a file</td>
+                </tr>
+
               </tbody>
 
             </table>
-<h2>MCPs</h2>
+            <h2>MCPs</h2>
             <h3>Market Place</h3>
-<ul><li><a href="https://mcp.so/servers">https://mcp.so/servers</a> </li>
-  <li><a href="https://glama.ai/">https://glama.ai/</a></li>
+            <ul>
+              <li><a href="https://mcp.so/servers">https://mcp.so/servers</a> </li>
+              <li><a href="https://glama.ai/">https://glama.ai/</a></li>
 
-</ul>
+            </ul>
 
 
             <table>
@@ -547,28 +550,35 @@ then use the remote name when pushing:
             </table>
             <h2>Skills</h2>
             <h3>Market Place</h3>
-            <ul><li><a href="https://www.skills.sh/">https://www.skills.sh/</a>
-            
-            </li>
-              <li> <a href="https://github.com/anthropics/skills/tree/main/skills/">https://github.com/anthropics/skills/tree/main/skills/</a>
-                </li>
-              <li><a href="https://www.skills.sh/skills/agent-browser">https://www.skills.sh/skills/agent-browser</a></li>
+            <ul>
+              <li><a href="https://www.skills.sh/">https://www.skills.sh/</a>
+
+              </li>
+              <li> <a
+                  href="https://github.com/anthropics/skills/tree/main/skills/">https://github.com/anthropics/skills/tree/main/skills/</a>
+              </li>
+              <li><a href="https://www.skills.sh/skills/agent-browser">https://www.skills.sh/skills/agent-browser</a>
+              </li>
             </ul>
             <h3>Installing Skills</h3>
             <ol>
-            <li>To install the agent browser skill you start in you terminal by installing the agent browser. You can do this by running:
-            <code>npm install -g agent-browser</code></p>
-            <li>Then install chromium
-            <code>agent-browser install</code></p>
-            <li>Then you can install the skill:
-            <code>npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser</code></p>
-            <li>ok to proceed? Y</li>
-            <li>When prompted 'Which agents do you want to install to?' select the agent and hit the space bar to proceed. You can install multiple agents by hitting 'Enter' after each selection.</li>
-            <li>Select global or project</li>
-            <li>As method select "copy to all agents" f you run agents inside isolated Docker containers</li>
+              <li>To install the agent browser skill you start in you terminal by installing the agent browser. You can
+                do this by running:
+                <code>npm install -g agent-browser</code></li>
+              <li>Then install chromium
+                <code>agent-browser install</code></li>
+              <li>Then you can install the skill:
+                <code>npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser</code></li>
+              <li>ok to proceed? Y</li>
+              <li>When prompted 'Which agents do you want to install to?' select the agent and hit the space bar to
+                proceed. You can install multiple agents by hitting 'Enter' after each selection.</li>
+              <li>Select global or project</li>
+              <li>As method select "copy to all agents" f you run agents inside isolated Docker containers</li>
             </ol>
-            <p>The skill added to the project can be pushed to github and anybody pulling it can run the skill inside their environments provided they have the necessary dependencies installed.In the case of agent-browser, you need to have agent-browser and chromium installed.</p>
-              
+            <p>The skill added to the project can be pushed to github and anybody pulling it can run the skill inside
+              their environments provided they have the necessary dependencies installed.In the case of agent-browser,
+              you need to have agent-browser and chromium installed.</p>
+
             <h3>listing skills</h3>
             <code>/skills</code>
 
@@ -576,16 +586,18 @@ then use the remote name when pushing:
             <p> delete the Skills folder in the .Claude directory</p>
 
             <h2>Claude Plugins</h2>
-            <a href="https://github.com/anthropics/claude-plugins-official">https://github.com/anthropics/claude-plugins-official</a>
+            <a
+              href="https://github.com/anthropics/claude-plugins-official">https://github.com/anthropics/claude-plugins-official</a>
             <p>Install Claude Plugins from the Claude Cli interface</p>
             <code>/plugin</code>
             <p> select the plugins by hitting the space bar and hit 'i' to install</p>
             <h2>Claude code cli with Jira mcp</h2>
             <h3>Installation and authentication and use</h3>
             <ol>
-              <li>run the following command in your terminal:<code>claude mcp add --transport http atlassian https://mcp.atlassian.com/v1/mcp</code></li>
+              <li>run the following command in your
+                terminal:<code>claude mcp add --transport http atlassian https://mcp.atlassian.com/v1/mcp</code></li>
               <li>authenticate with the browser flow</li>
-              <li>run a command like 'tell me about the jira issue 123456'</code></li>
+              <li>run a command like 'tell me about the jira issue 123456'</li>
             </ol>
 
             <table>
@@ -595,12 +607,12 @@ then use the remote name when pushing:
                   <th>feature_dev plugin</th>
                 </tr>
               </thead>
-                <tbody>
-                  <tr> 
-                    <td>autonomy - maxes out the freedom of action granted to claude</td>
-                    <td>discipline - controlled and disciplined development process</td>
-                  </tr>
-                </tbody>
+              <tbody>
+                <tr>
+                  <td>autonomy - maxes out the freedom of action granted to claude</td>
+                  <td>discipline - controlled and disciplined development process</td>
+                </tr>
+              </tbody>
             </table>
 
             <h2>Claude code cli with github mcp</h2>
@@ -608,48 +620,56 @@ then use the remote name when pushing:
             <ol>
               <li>create a repo on github</li>
               <li>create a fine grained personal access token in the profile settings and copy it somewhere safe</li>
-              <li>clone the repo on your local machine using:<code>git clone https://github.com/yourusername/yourrepo.git</code></li>
+              <li>clone the repo on your local machine
+                using:<code>git clone https://github.com/yourusername/yourrepo.git</code></li>
               <li>open the project in your code editor</li>
-              <li>run the following command in your editor's terminal to authenticate with github mcp:<code>claude mcp add --transport http github https://api.githubcopilot.com/mcp --header "Authorization: Bearer YOUR_TOKEN_FROM_STEP2"</code></li>
+              <li>run the following command in your editor's terminal to authenticate with github
+                mcp:<code>claude mcp add --transport http github https://api.githubcopilot.com/mcp --header "Authorization: Bearer YOUR_TOKEN_FROM_STEP2"</code>
+              </li>
               <li>run a command like <code>create a github issue that readme is missing</code></li>
-    
+
             </ol>
             <h2>Example of a workflow using atlassian and github mcps</h2>
 
             <ol>
               <li>create a feature task in Jira with a detailed description</li>
-              <li>in the claude code cli session, ask  claude to'carry out the jira issue xxxxx and raise a PR with the changes'</li>
-              <li>in the claude code cli session, ask  claude to move the Jira issue to done</li>
-              <li>in the claude code cli session, ask  claude to merge the PR</code></li>
-          </ol>
-          <h2>Example of a request using feature_dev plugin</h2>
-          <code> /feature-dev:feature-dev implement jira issue XXX in a Next.js application in a directory called frontend, then raise a PR when done</code>
-          <h2>Good practices</h2>
-          <p>It's a good idea to keep an eye on the context by using <code> /context</code> If you notice that the context starting to get full , you should anticipate and compact to reset it.</p>
-          <ol>
-              <li>ask claude to update CLAUDE.md to the latest changes<code> Add concise details to the end of CLAUDE.md with an update of what has been implemented, and change anything that is no longer accurate.</code></li>
+              <li>in the claude code cli session, ask claude to'carry out the jira issue xxxxx and raise a PR with the
+                changes'</li>
+              <li>in the claude code cli session, ask claude to move the Jira issue to done</li>
+              <li>in the claude code cli session, ask claude to merge the PR</li>
+            </ol>
+            <h2>Example of a request using feature_dev plugin</h2>
+            <code> /feature-dev:feature-dev implement jira issue XXX in a Next.js application in a directory called frontend, then raise a PR when done</code>
+            <h2>Good practices</h2>
+            <p>It's a good idea to keep an eye on the context by using <code> /context</code> If you notice that the
+              context starting to get full , you should anticipate and compact to reset it.</p>
+            <ol>
+              <li>ask claude to update CLAUDE.md to the latest
+                changes<code> Add concise details to the end of CLAUDE.md with an update of what has been implemented, and change anything that is no longer accurate.</code>
+              </li>
               <li>reset the context completely with <code> /clear</code> or by compacting with <code></code></li>
-          </ol>
+            </ol>
 
           </div><a class="top" href="#home">↑ Back to top</a>
         </div>
       </details>
     </section>
 
-    <section>
+    <section class="topic" id="Codexcli">
       <details>
-        <summary>codex cli</summary>
+        <summary>Codex cli</summary>
         <div class="content">
           <div class="card">
             <h2>Installation</h2>
             <ul>
               <li># https://developers.openai.com/codex/cli/</li>
               <li># npm install -g @openai/codex</li>
-              
+
             </ul>
             <h2>Usage</h2>
             <p>codex exec "please review the file planning/Plan.md and write your feedback to planning/REVIEW.md"</p>
           </div>
+        </div>
       </details>
     </section>
 
@@ -738,7 +758,6 @@ then use the remote name when pushing:
           </div>
 
         </div><a class="top" href="#home">↑ Back to top</a>
-        </div>
       </details>
     </section>
 
@@ -1683,90 +1702,90 @@ export class CardComponent { @Input() name = ''; }</code></pre>
       <details>
         <summary>🗄️ Databases</summary>
         <div class="content">
-    
-         
-      
-              <div class="card">
-                <h2>SQL vs MongoDB</h2>
-                <p></p>
-                <table>
-                  <tr>
-                    <th>SQL</th>
-                    <th>MongoDB</th>
-                  </tr>
-                  <tr>
-                    <td>Relational database</td>
-                    <td>Document-oriented NoSQL database</td>
-                  </tr>
-                  <tr>
-                    <td>Uses structured query language (SQL)</td>
-                    <td>Uses a flexible, JSON-like query language</td>
-                  </tr>
-                  <tr>
-                    <td>Data is stored in tables with rows and columns</td>
-                    <td>Data is stored in collections of documents (BSON format)</td>
-                  </tr>
-                  <tr>
-                    <td>Schema is predefined and rigid</td>
-                    <td>Schema is dynamic and flexible</td>
-                  </tr>
-                  <tr>
-                    <td>Supports complex joins and transactions</td>
-                    <td>Limited support for joins; transactions are supported but less common</td>
-                  </tr>
-                </table>
-              </div>
-              <div class="card">
-                <h2>CRUD Operations</h2>
-                <table>
-                  <tr>
-                    <th>Operation</th>
-                    <th>SQL</th>
-                    <th>MongoDB</th>
-                  </tr>
-                  <tr>
-                    <td>Create</td>
-                    <td>INSERT INTO table_name (column1, column2) VALUES (value1, value2);</td>
-                    <td>db.collection.insertOne({ field1: value1, field2: value2 });</td>
-                  </tr>
-                  <tr>
-                    <td>Read</td>
-                    <td>SELECT * FROM table_name WHERE condition;</td>
-                    <td>db.collection.find({ field: value });</td>
-                  </tr>
-                  <tr>
-                    <td>Update</td>
-                    <td>UPDATE table_name SET column1 = value1 WHERE condition;</td>
-                    <td>db.collection.updateOne({ field: value }, { $set: { field: newValue } });</td>
-                  </tr>
-                  <tr>
-                    <td>Delete</td>
-                    <td>DELETE FROM table_name WHERE condition;</td>
-                    <td>db.collection.deleteOne({ field: value });</td>
-                  </tr>
-                </table>
-              </div>
-              <div class="card">
-                <h2>Joins</h2>
-                <p>SQL databases support joins to combine data from multiple tables based on related columns. MongoDB
-                  does not have traditional joins, but it can perform similar operations using the aggregation framework
-                  or by embedding related data within documents.</p>
-                <p>MongoDB's $lookup stage is used to perform left outer joins between collections.</p>
-                <table>
-                  <tr>
-                    <th>Join Type</th>
-                    <th>SQL</th>
-                    <th>MongoDB</th>
-                  </tr>
-                  <tr>
-                    <td>INNER JOIN</td>
-                    <td>SELECT * FROM table1 INNER JOIN table2 ON table1.id = table2.id;</td>
-                    <td>db.collection.aggregate([{ $lookup: { from: "otherCollection", localField: "field1",
-                      foreignField: "field2", as: "joinedData" } }]);</td>
-                  </tr>
-                </table>
-              </div>
-       
+
+
+
+          <div class="card">
+            <h2>SQL vs MongoDB</h2>
+            <p></p>
+            <table>
+              <tr>
+                <th>SQL</th>
+                <th>MongoDB</th>
+              </tr>
+              <tr>
+                <td>Relational database</td>
+                <td>Document-oriented NoSQL database</td>
+              </tr>
+              <tr>
+                <td>Uses structured query language (SQL)</td>
+                <td>Uses a flexible, JSON-like query language</td>
+              </tr>
+              <tr>
+                <td>Data is stored in tables with rows and columns</td>
+                <td>Data is stored in collections of documents (BSON format)</td>
+              </tr>
+              <tr>
+                <td>Schema is predefined and rigid</td>
+                <td>Schema is dynamic and flexible</td>
+              </tr>
+              <tr>
+                <td>Supports complex joins and transactions</td>
+                <td>Limited support for joins; transactions are supported but less common</td>
+              </tr>
+            </table>
+          </div>
+          <div class="card">
+            <h2>CRUD Operations</h2>
+            <table>
+              <tr>
+                <th>Operation</th>
+                <th>SQL</th>
+                <th>MongoDB</th>
+              </tr>
+              <tr>
+                <td>Create</td>
+                <td>INSERT INTO table_name (column1, column2) VALUES (value1, value2);</td>
+                <td>db.collection.insertOne({ field1: value1, field2: value2 });</td>
+              </tr>
+              <tr>
+                <td>Read</td>
+                <td>SELECT * FROM table_name WHERE condition;</td>
+                <td>db.collection.find({ field: value });</td>
+              </tr>
+              <tr>
+                <td>Update</td>
+                <td>UPDATE table_name SET column1 = value1 WHERE condition;</td>
+                <td>db.collection.updateOne({ field: value }, { $set: { field: newValue } });</td>
+              </tr>
+              <tr>
+                <td>Delete</td>
+                <td>DELETE FROM table_name WHERE condition;</td>
+                <td>db.collection.deleteOne({ field: value });</td>
+              </tr>
+            </table>
+          </div>
+          <div class="card">
+            <h2>Joins</h2>
+            <p>SQL databases support joins to combine data from multiple tables based on related columns. MongoDB
+              does not have traditional joins, but it can perform similar operations using the aggregation framework
+              or by embedding related data within documents.</p>
+            <p>MongoDB's $lookup stage is used to perform left outer joins between collections.</p>
+            <table>
+              <tr>
+                <th>Join Type</th>
+                <th>SQL</th>
+                <th>MongoDB</th>
+              </tr>
+              <tr>
+                <td>INNER JOIN</td>
+                <td>SELECT * FROM table1 INNER JOIN table2 ON table1.id = table2.id;</td>
+                <td>db.collection.aggregate([{ $lookup: { from: "otherCollection", localField: "field1",
+                  foreignField: "field2", as: "joinedData" } }]);</td>
+              </tr>
+            </table>
+          </div>
+
 
         </div>
       </details>
